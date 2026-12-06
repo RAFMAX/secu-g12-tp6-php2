@@ -1,0 +1,112 @@
+/* ===== Style de base : conteneur, tableau et colonnes ===== */
+* { box-sizing: border-box; }
+
+body {
+    background: #f2f4f7;
+    margin: 0;
+    padding: 30px 10px;
+}
+
+/* Conteneur : centre le tableau et impose Calibri comme première police */
+#table_container {
+    font-family: Calibri, Arial, sans-serif;
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background: #0a7abf;
+    color: #fff;
+    padding: 9px 6px;
+    border: 1px solid #fff;
+    text-align: center;
+}
+
+td {
+    padding: 9px 8px;
+    border: 1px solid #ddd;
+}
+
+.col_number { text-align: center; width: 70px; }
+.col_text   { text-align: left; }
+.col_chkbox { text-align: center; width: 70px; }
+
+/* ===== Espace résumé ===== */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 8px;
+    font-size: 13px;
+}
+#container_summary p { margin: 0; }
+
+/* ===== Formulaire de saisie ===== */
+#form_container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    padding: 6px 4px 12px;
+    font-size: 13px;
+}
+.form_group { display: flex; align-items: center; gap: 4px; }
+.form_label { font-weight: bold; }
+.form_field { padding: 5px; border: 1px solid #aaa; }
+
+/* ===== Boutons ===== */
+button { cursor: pointer; font-family: inherit; }
+.btn-add, .btn-del, .btn-consol {
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 11px;
+    padding: 6px 10px;
+}
+.btn-add    { background: #12b012; }
+.btn-consol { background: #b8860b; }
+.btn-del    { background: #ee1111; }
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 14px 6px 6px;
+}
+
+/* ===== Pages formAdd.php / formDelete.php / dataJson.php ===== */
+.form_page {
+    font-family: Calibri, Arial, sans-serif;
+    width: 90%;
+    max-width: 520px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+.form_page h2 { margin: 0 0 16px; color: #0a7abf; }
+.form_page .form_group { margin-bottom: 12px; }
+.form_page .form_label { width: 70px; }
+.form_page .form_field { flex: 1; }
+.form_buttons { display: flex; gap: 10px; margin-top: 18px; }
+.form_buttons button { padding: 8px 18px; font-size: 13px; }
+.btn-cancel, .btn-return {
+    border: none;
+    background: #0a7abf;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 18px;
+}
+.error { color: #c00; font-size: 13px; margin: 0 0 12px; }
+.json_page p { word-break: break-word; font-size: 13px; }
+/* Les boutons de index.php sont dans des <form> : on les aligne sur une ligne */
+#container_btn form { margin: 0; }
